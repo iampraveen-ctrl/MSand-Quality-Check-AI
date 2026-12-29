@@ -1,9 +1,30 @@
-streamlit
-tensorflow
-opencv-python
-scikit-learn
-pandas
-numpy
-matplotlib
-reportlab
-Pillow
+# Core numerical & data processing (Python 3.10 - 3.12 compatible)
+numpy>=1.26.4,<2.1.0
+pandas>=2.2.2,<3.0.0
+Pillow>=10.3.0,<12.0.0
+
+# Computer Vision & Image Processing (headless = safe for Streamlit Cloud)
+opencv-python-headless>=4.9.0.80,<5.0.0
+scikit-image>=0.23.2,<0.26.0
+
+# Machine Learning & Deep Learning (Hybrid CNN + Random Forest)
+scikit-learn>=1.4.2,<1.7.0
+joblib>=1.4.2,<2.0.0
+tensorflow>=2.16.1,<2.20.0
+
+# Frontend Dashboard & Interactive Charts
+streamlit>=1.37.0,<2.0.0
+plotly>=5.22.0,<6.0.0
+
+# Database ORM (SQLite)
+SQLAlchemy>=2.0.30,<3.0.0
+
+# PDF & Report Generation
+reportlab>=4.2.0,<5.0.0
+matplotlib>=3.8.4,<4.0.0
+
+# Configuration & Environment
+python-dotenv>=1.0.1,<2.0.0
+
+# Testing
+pytest>=8.2.0,<9.0.0

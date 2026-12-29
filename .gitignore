@@ -1,43 +1,71 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-
-# Virtual Environment
+# Python virtual environments
 .venv/
 venv/
 env/
+ENV/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Testing & tooling
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
 
 # Jupyter
 .ipynb_checkpoints/
 
-# TensorFlow / Keras
-*.h5
-*.keras
-*.pb
-saved_model/
+# Environment variables & secrets
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
 
-# Machine Learning
-*.pkl
-*.joblib
-
-# Dataset
+# Local datasets & runtime user uploads (do NOT commit raw images/datasets)
 dataset/raw/*
+!dataset/raw/.gitkeep
 dataset/processed/*
+!dataset/processed/.gitkeep
+dataset/uploads/*
+!dataset/uploads/.gitkeep
+*.zip
+*.tar.gz
 
-# Generated Reports
+# SQLite database files
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Generated reports & logs
 reports/generated/*
+!reports/generated/.gitkeep
+logs/*
+!logs/.gitkeep
+*.log
 
-# IDE
+# Large trained ML model binaries (share via GitHub Releases / Git LFS / cloud)
+models/*.h5
+models/*.keras
+models/*.pb
+models/*.tflite
+models/*.pkl
+models/*.joblib
+models/*.onnx
+saved_model/
+!models/README.md
+!models/.gitkeep
+
+# IDE & OS files
 .vscode/
 .idea/
-
-# OS
 .DS_Store
 Thumbs.db
-
-# Environment Variables
-.env
-
-# Logs
-*.log
+desktop.ini
